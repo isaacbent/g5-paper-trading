@@ -1,0 +1,26 @@
+{
+  "effective_from": "2026-12-01",
+  "decided_on": "2026-11-30",
+  "block": "P10",
+  "strategy": "P10_HAA_BAA_GTAA5",
+  "spec_hash": "83787d2e300c76f219f6cc2407d3d3210247371690ef3f1442c03e5a3a1cfcc0",
+  "components": {
+    "HAA": {
+      "BIL": 1.0
+    },
+    "BAA_G12": {
+      "BIL": 0.6667,
+      "DBC": 0.3333
+    },
+    "GTAA5": {
+      "BIL": 0.8,
+      "SPY": 0.2
+    }
+  },
+  "weights": {
+    "BIL": 0.8222,
+    "DBC": 0.1111,
+    "SPY": 0.0667
+  },
+  "execute": "apertura de la primera sesion de diciembre (2026-12-01); se mantiene hasta la apertura de la primera sesion de enero"
+}
