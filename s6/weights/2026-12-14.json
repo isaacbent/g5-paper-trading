@@ -1,0 +1,51 @@
+{
+  "strategy": "S6 growth selection (paper follow-up)",
+  "execute_at_open_of": "2026-12-14",
+  "decided_on_close_of": "2026-12-11",
+  "published_utc": "2026-12-12T12:02:03Z",
+  "aggregate_target_weights": {
+    "BIL": 0.6794,
+    "IEF": 0.2839,
+    "XLV": 0.0194,
+    "XLP": 0.0194,
+    "EFA": 0.0117,
+    "TLT": 0.01,
+    "XLF": 0.0094,
+    "XLE": 0.0061,
+    "DBC": 0.0044,
+    "QQQ": -0.0437
+  },
+  "tranches": [
+    {
+      "tranche": 0,
+      "last_decision_close": "2026-12-07",
+      "exposure": 1.0,
+      "redecides_at_close_of_D": false
+    },
+    {
+      "tranche": 1,
+      "last_decision_close": "2026-12-08",
+      "exposure": 1.0,
+      "redecides_at_close_of_D": false
+    },
+    {
+      "tranche": 2,
+      "last_decision_close": "2026-12-09",
+      "exposure": 1.0,
+      "redecides_at_close_of_D": false
+    },
+    {
+      "tranche": 3,
+      "last_decision_close": "2026-12-10",
+      "exposure": 1.0,
+      "redecides_at_close_of_D": false
+    },
+    {
+      "tranche": 4,
+      "last_decision_close": "2026-12-11",
+      "exposure": 1.0,
+      "redecides_at_close_of_D": true
+    }
+  ],
+  "note": "5 tranches of 20 %; one tranche re-decides each session; no volatility layer; rest in BIL"
+}

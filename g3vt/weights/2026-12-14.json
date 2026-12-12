@@ -1,0 +1,15 @@
+{
+  "strategy": "G3VT",
+  "execute_at_open_of": "2026-12-14",
+  "decided_on_close_of": "2026-12-11",
+  "published_utc": "2026-12-12T12:01:50Z",
+  "target_weights": {
+    "BIL": 0.4771,
+    "IEF": 0.2498,
+    "EFA": 0.1353,
+    "XLV": 0.0689,
+    "XLP": 0.0689
+  },
+  "exposure_now": 1.0,
+  "note": "weights already scaled by the current exposure; the uninvested part is in BIL. The exposure is re-decided every close (see exposure.csv)."
+}
