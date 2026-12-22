@@ -1,0 +1,20 @@
+{
+  "portfolio": "P4",
+  "execute_at_close_of": "2026-12-21",
+  "holds_session": "2026-12-22",
+  "decided_on_close_of": "2026-12-21",
+  "published_utc": "2026-12-22T12:01:38Z",
+  "target_weights": {
+    "SMH": 0.2,
+    "IWM": 0.025,
+    "CASH": 0.775
+  },
+  "exposure": 0.225,
+  "positions_by_strategy": {
+    "FX415": "SMH",
+    "DF374": "none",
+    "IWM_UP_DN_20D": "IWM",
+    "DR20": "none"
+  },
+  "note": "weights after caps; entries and exits happen at the close of decided_on_close_of; uninvested part not invested (CASH, 0 %)"
+}

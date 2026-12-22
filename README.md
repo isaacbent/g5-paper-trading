@@ -117,6 +117,8 @@ muestra. Se sigue solo como observación. Reglas congeladas y no publicadas.
 
 ## Cambios
 
+- **2026-12-22** — Por el mismo motivo, el cierre del 21-12 se publicó a las 12:01 UTC del 22-12, unas 12,5 horas tarde, solo con datos hasta el cierre del 21-12 y con las reglas congeladas. Las señales y los pesos para la sesión del 22-12 se publicaron antes de su apertura.
+
 - **2026-12-19** — Por el mismo motivo, el cierre del viernes 18-12 se publicó el sábado 19-12 a las 12:01 UTC, solo con datos hasta el cierre del 18-12 y con las reglas congeladas. Las señales y los pesos para la sesión del lunes 21-12 quedan publicados con margen antes de su apertura.
 
 - **2026-12-18** — Por el mismo motivo, el cierre del 17-12 se publicó a las 12:01 UTC del 18-12, unas 12,5 horas tarde, solo con datos hasta el cierre del 17-12 y con las reglas congeladas. Las señales y los pesos para la sesión del 18-12 se publicaron antes de su apertura.
