@@ -1,0 +1,66 @@
+{
+  "strategy": "S5 stability selection (paper follow-up)",
+  "execute_at_open_of": "2026-12-29",
+  "decided_on_close_of": "2026-12-28",
+  "published_utc": "2026-12-29T12:01:40Z",
+  "aggregate_target_weights": {
+    "BIL": 0.5495,
+    "SPY": 0.1024,
+    "IEF": 0.0923,
+    "XLV": 0.0538,
+    "XLE": 0.0538,
+    "XLP": 0.0538,
+    "SHY": 0.0463,
+    "DBC": 0.0304,
+    "VNQ": 0.011,
+    "TLT": 0.0058,
+    "IWM": 0.0022,
+    "EFA": 0.0022,
+    "EEM": 0.0022,
+    "EWJ": 0.0008,
+    "HYG": 0.0008,
+    "IBB": 0.0006,
+    "XBI": 0.0006,
+    "XLF": 0.0006,
+    "XLY": 0.0006,
+    "LQD": 0.0004,
+    "QQQ": -0.0008,
+    "GLD": -0.0009,
+    "XLU": -0.0026,
+    "XLI": -0.0029,
+    "XLK": -0.0029
+  },
+  "tranches": [
+    {
+      "tranche": 0,
+      "last_decision_close": "2026-12-21",
+      "exposure": 1.0,
+      "redecides_at_close_of_D": false
+    },
+    {
+      "tranche": 1,
+      "last_decision_close": "2026-12-22",
+      "exposure": 1.0,
+      "redecides_at_close_of_D": false
+    },
+    {
+      "tranche": 2,
+      "last_decision_close": "2026-12-23",
+      "exposure": 1.0,
+      "redecides_at_close_of_D": false
+    },
+    {
+      "tranche": 3,
+      "last_decision_close": "2026-12-24",
+      "exposure": 1.0,
+      "redecides_at_close_of_D": false
+    },
+    {
+      "tranche": 4,
+      "last_decision_close": "2026-12-28",
+      "exposure": 1.0,
+      "redecides_at_close_of_D": true
+    }
+  ],
+  "note": "5 tranches of 20 %; one tranche re-decides each session; no volatility layer; rest in BIL"
+}
