@@ -117,6 +117,8 @@ muestra. Se sigue solo como observación. Reglas congeladas y no publicadas.
 
 ## Cambios
 
+- **2027-01-01** — Por el mismo motivo, el cierre del 31-12 (fin de mes) se publicó a las 12:02 UTC del 01-01, con la bolsa cerrada por Año Nuevo, solo con datos hasta el cierre del 31-12 y con las reglas congeladas. Los pesos P10 de enero, las señales y los pesos para la sesión del lunes 04-01 quedan publicados con margen antes de su apertura.
+
 - **2026-12-31** — Por el mismo motivo, el cierre del 30-12 se publicó a las 12:01 UTC del 31-12, unas 12,5 horas tarde, solo con datos hasta el cierre del 30-12 y con las reglas congeladas. Las señales y los pesos para la sesión del 31-12 se publicaron antes de su apertura.
 
 - **2026-12-30** — Por el mismo motivo, el cierre del 29-12 se publicó a las 12:01 UTC del 30-12, unas 12,5 horas tarde, solo con datos hasta el cierre del 29-12 y con las reglas congeladas. Las señales y los pesos para la sesión del 30-12 se publicaron antes de su apertura.

@@ -1,0 +1,22 @@
+{
+  "effective_from": "2027-01-04",
+  "decided_on": "2026-12-31",
+  "block": "P10",
+  "strategy": "P10_HAA_BAA_GTAA5",
+  "spec_hash": "83787d2e300c76f219f6cc2407d3d3210247371690ef3f1442c03e5a3a1cfcc0",
+  "components": {
+    "HAA": {
+      "BIL": 1.0
+    },
+    "BAA_G12": {
+      "BIL": 1.0
+    },
+    "GTAA5": {
+      "BIL": 1.0
+    }
+  },
+  "weights": {
+    "BIL": 1.0
+  },
+  "execute": "apertura de la primera sesion de enero (2027-01-04); se mantiene hasta la apertura de la primera sesion de febrero"
+}
